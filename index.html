@@ -19,8 +19,8 @@ a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:2px}a:hover
 <style>
 header{position:absolute;inset:0 0 auto;z-index:2}header .in{display:flex;align-items:center;gap:8px 26px;padding-block:18px;width:100%;max-width:1400px;flex-wrap:wrap}
 header a{text-decoration:none;font-weight:600;min-height:44px;display:flex;align-items:center}header a:hover{text-decoration:underline}.logo{gap:12px;font-size:20px;font-weight:750;margin-right:auto;letter-spacing:-.02em}.logo svg{width:46px}
-.hero{position:relative;min-height:min(860px,94vh);display:grid;align-items:center;background:#c9c8eb url(hero.jpg) 78% 60%/cover no-repeat}
-.hero .in{max-width:1400px;width:100%;padding-block:110px 60px}.hero h1{font-size:clamp(38px,4.3vw,62px);max-width:10.5em}.hero p{font-size:clamp(17px,1.5vw,20px);max-width:25em;margin:22px 0 28px}.hero .in>div{max-width:min(43%,600px)}
+.hero{--w:max(102vw,min(147.4vw,215vh,1980px));position:relative;min-height:min(94vh,66vw,max(860px,42vw));display:grid;align-items:center;background:#c9c8eb url(hero-wide.jpg) calc(52vw - .527*var(--w)) 55%/var(--w) auto no-repeat}
+.hero .in{max-width:1400px;width:100%;padding-block:110px 60px}.hero h1{font-size:clamp(38px,4.3vw,62px);max-width:10.5em}.hero p{font-size:clamp(17px,1.5vw,20px);max-width:25em;margin:22px 0 28px}.hero .in>div{max-width:min(43vw,590px)}
 @media(max-width:900px){.hero{display:block;min-height:0;background:#c9c8eb}.hero .in{padding-block:130px 30px}.hero .in>div{max-width:620px}.hero::after{content:"";display:block;height:clamp(290px,62vw,520px);background:url(hero.jpg) 84% 70%/auto 118% no-repeat;-webkit-mask:linear-gradient(transparent,#000 22%);mask:linear-gradient(transparent,#000 22%)}}
 @media(max-width:560px){header .in{gap:0 20px}.logo{width:100%}.hero .in{padding-top:136px}.hero::after{background-position:76% 70%}}
 </style>
@@ -29,7 +29,7 @@ header a{text-decoration:none;font-weight:600;min-height:44px;display:flex;align
 <section class="hero"><div class="in"><div><h1>I build AI that finds the signal in scans, papers and the live web</h1><p>I’m Rishab, a software engineer in Buffalo, NY. I spent 2.5+ years building software at TCS, then earned an M.S. in Computer Science and published an IEEE paper on AI for brain MRI.</p><div class="row"><a class="btn" href="#work">See my work</a><a class="btn o" href="#contact">Contact me</a></div></div></div></section>
 
 <style>.reel{background:var(--ink);color:#fff}.reel .in{display:grid;gap:26px}.reel .top{display:flex;flex-wrap:wrap;gap:8px 40px;align-items:end;justify-content:space-between}.reel p{max-width:34em;color:#d9d3f2}video{display:block;width:100%;aspect-ratio:16/9;background:#2b1f4a}.reel :focus-visible{outline-color:#fff}</style>
-<section class="reel band" id="reel"><div class="in"><div class="top"><h2>Three projects in 31 seconds</h2><p>Every picture shows the same idea: a lot of input, and the one thing worth seeing.</p></div><video id="vid" controls playsinline preload="metadata" poster="poster.jpg" src="showreel.mp4" aria-label="Showreel with music, showing SSL for Alzheimer’s, PaperDigest AI and Wheniverse"></video></div></section>
+<section class="reel band" id="reel"><div class="in"><div class="top"><h2>Three projects in 31 seconds</h2><p>Every picture shows the same idea: a lot of input, and the one thing worth seeing.</p></div><video id="vid" controls playsinline preload="metadata" poster="cover.jpg" src="showreel.mp4" aria-label="Showreel with music, showing SSL for Alzheimer’s, PaperDigest AI and Wheniverse"></video></div></section>
 
 <style>
 .proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.pic{background-size:cover;min-height:340px}.proj:nth-of-type(even) .pic{order:2}

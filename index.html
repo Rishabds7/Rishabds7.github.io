@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rishab S portfolio</title>
+<meta name="description" content="Portfolio of Rishab S, a software engineer with an M.S. in Computer Science. Projects: SSL for Alzheimer’s, PaperDigest AI and Wheniverse.">
+<meta property="og:title" content="Rishab S, software engineer"><meta property="og:description" content="AI projects, research and experience."><meta property="og:type" content="website"><meta property="og:url" content="https://rishabds7.github.io/"><meta property="og:image" content="https://rishabds7.github.io/thumb.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg">
+<style>
+@font-face{font-family:"Schibsted Grotesk";src:url(sg.woff2) format("woff2");font-weight:400 900;font-display:swap}
+:root{color-scheme:light;--lilac:#cfcbee;--mid:#b1a3de;--deep:#9d93d3;--ink:#1d1433;--red:#f1441f}
+*{box-sizing:border-box;min-width:0;margin:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{background:var(--lilac);color:var(--ink);font:400 17px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:750;letter-spacing:-.035em;line-height:1.04;text-wrap:balance}h2{font-size:clamp(34px,4.6vw,52px)}h3{font-size:22px;letter-spacing:-.015em;line-height:1.2}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:2px}a:hover{text-decoration-color:var(--red)}:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.in{width:min(1240px,100%);margin-inline:auto;padding-inline:max(16px,4vw)}.band{padding-block:clamp(48px,7vw,96px)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--ink);color:#fff;font-family:inherit;font-weight:650;font-size:16px;line-height:1;border:0;text-decoration:none;cursor:pointer}.btn:hover{background:#36275c}.btn.o{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}.btn.o:hover{background:var(--ink);color:#fff}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<style>
+header{position:absolute;inset:0 0 auto;z-index:2}header .in{display:flex;align-items:center;gap:8px 26px;padding-block:18px;width:100%;max-width:1400px;flex-wrap:wrap}
+header a{text-decoration:none;font-weight:600;min-height:44px;display:flex;align-items:center}header a:hover{text-decoration:underline}.logo{gap:12px;font-size:20px;font-weight:750;margin-right:auto;letter-spacing:-.02em}.logo svg{width:46px}
+.hero{position:relative;min-height:min(860px,94vh);display:grid;align-items:center;background:#c9c8eb url(hero.jpg) 78% 60%/cover no-repeat}
+.hero .in{max-width:1400px;width:100%;padding-block:110px 60px}.hero h1{font-size:clamp(38px,4.3vw,62px);max-width:10.5em}.hero p{font-size:clamp(17px,1.5vw,20px);max-width:25em;margin:22px 0 28px}.hero .in>div{max-width:min(43%,600px)}
+@media(max-width:900px){.hero{display:block;min-height:0;background:#c9c8eb}.hero .in{padding-block:130px 30px}.hero .in>div{max-width:620px}.hero::after{content:"";display:block;height:clamp(290px,62vw,520px);background:url(hero.jpg) 84% 70%/auto 118% no-repeat;-webkit-mask:linear-gradient(transparent,#000 22%);mask:linear-gradient(transparent,#000 22%)}}
+@media(max-width:560px){header .in{gap:0 20px}.logo{width:100%}.hero .in{padding-top:136px}.hero::after{background-position:76% 70%}}
+</style>
+<header><div class="in"><a class="logo" href="#top"><svg viewBox="4 0 216 146" aria-hidden="true"><g fill="#1d1433"><path d="M8 42l20-8v100l-20 8zM37 39l20-8v100l-20 8zM95 32l20-8v100l-20 8zM124 29l20-8v100l-20 8zM153 26l20-8v100l-20 8zM182 23l20-8v100l-20 8z"/></g><path fill="#f1441f" d="M66 12l20-8v100l-20 8z"/></svg>Rishab S</a><a href="#reel">Showreel</a><a href="#work">Work</a><a href="#about">Experience</a><a href="#contact">Contact</a></div></header>
+<main id="top">
+<section class="hero"><div class="in"><div><h1>I build AI that finds the signal in scans, papers and the live web</h1><p>I’m Rishab, a software engineer in Buffalo, NY. I spent 2.5+ years building software at TCS, then earned an M.S. in Computer Science and published an IEEE paper on AI for brain MRI.</p><div class="row"><a class="btn" href="#work">See my work</a><a class="btn o" href="#contact">Contact me</a></div></div></div></section>
+
+<style>.reel{background:var(--ink);color:#fff}.reel .in{display:grid;gap:26px}.reel .top{display:flex;flex-wrap:wrap;gap:8px 40px;align-items:end;justify-content:space-between}.reel p{max-width:34em;color:#d9d3f2}video{display:block;width:100%;aspect-ratio:16/9;background:#2b1f4a}.reel :focus-visible{outline-color:#fff}</style>
+<section class="reel band" id="reel"><div class="in"><div class="top"><h2>Three projects in 31 seconds</h2><p>Every picture shows the same idea: a lot of input, and the one thing worth seeing.</p></div><video id="vid" controls playsinline preload="metadata" poster="poster.jpg" src="showreel.mp4" aria-label="Showreel with music, showing SSL for Alzheimer’s, PaperDigest AI and Wheniverse"></video></div></section>
+
+<style>
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.pic{background-size:cover;min-height:340px}.proj:nth-of-type(even) .pic{order:2}
+.txt{padding:clamp(40px,6vw,92px) max(16px,5vw);display:grid;gap:22px;align-content:center;max-width:760px}.proj:nth-of-type(even) .txt{justify-self:end}
+.lead{font-size:20px;line-height:1.45;font-weight:500}.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 20px}.nums b{display:block;font-size:clamp(34px,4vw,56px);line-height:1;letter-spacing:-.05em;font-weight:780}.nums span{display:block;max-width:11.5em;font-size:15px;line-height:1.35;margin-top:6px}
+ol.flow{list-style:none;padding:0;display:grid;gap:10px}ol.flow li{display:grid;grid-template-columns:10px 1fr;gap:14px;font-weight:450}ol.flow li::before{content:"";background:var(--ink);transform:skewY(-20deg);margin-block:4px}ol.flow li:last-child::before{background:var(--red)}ol.flow b{font-weight:700}
+.sm{font-size:15px}
+@media(max-width:860px){.proj{grid-template-columns:minmax(0,1fr)}.pic{min-height:0;aspect-ratio:16/10}.proj:nth-of-type(even) .pic{order:0}.proj:nth-of-type(even) .txt{justify-self:start}.txt{padding-block:34px 56px}}
+</style>
+<div id="work">
+<section class="proj" style="background:var(--mid)"><div class="pic" role="img" aria-label="Lilac brain sculpture with one vermilion fold" style="background-image:url(ssl.jpg);background-position:49% 50%"></div><div class="txt">
+<h2>SSL for Alzheimer’s</h2><p class="lead">Labeled brain scans are rare and expensive. This model first learns from unlabeled MRI, then needs only a few labels to classify disease.</p>
+<div class="nums"><div><b>100k</b><span>unlabeled MRI images for pre-training</span></div><div><b>450</b><span>labeled images per class for fine-tuning</span></div><div><b>84%</b><span>accuracy in the published IEEE study</span></div></div>
+<ol class="flow"><li><span><b>Pre-train.</b> SimCLR with a ResNet-50 encoder and NT-Xent loss</span></li><li><span><b>Fine-tune.</b> Alzheimer’s (4 classes), brain tumor (4), Parkinson’s (2), multiple sclerosis (2)</span></li><li><span><b>Explain.</b> Grad-CAM heatmaps show which brain regions drove each prediction</span></li></ol>
+<p><b>Honorable Mention, AI 4 Alzheimer’s hackathon.</b> Built with Pavithran Gnanasekaran and Piyush Gulhane.</p>
+<p class="sm">Research use only. It has not been tested on patients and is not for diagnosis. The public datasets it uses are not diverse, so results may not hold for every group.</p>
+<div class="row"><a class="btn" href="https://huggingface.co/spaces/Piyushg7/AI4Alzheimers">Try the demo</a><a class="btn o" href="https://github.com/Rishabds7/SSL-for-alzheimers">Code</a><a class="btn o" href="https://devpost.com/software/ssl-for-alzheimers">Devpost</a></div></div></section>
+
+<section class="proj" style="background:var(--deep)"><div class="pic" role="img" aria-label="Tall stack of lilac paper with one vermilion sheet" style="background-image:url(paper.jpg);background-position:49% 50%"></div><div class="txt">
+<h2>PaperDigest AI</h2><p class="lead">A full-stack research assistant. Upload papers and it summarizes each section, then lines them all up in one comparison table.</p>
+<ol class="flow"><li><span><b>Upload.</b> Celery and Redis process each PDF in the background</span></li><li><span><b>Split.</b> PyMuPDF and custom rules find the abstract, methods and other sections</span></li><li><span><b>Embed.</b> Text becomes 384-dimension vectors, stored in PostgreSQL with pgvector</span></li><li><span><b>Retrieve.</b> Search finds the closest passages and adds them to the prompt</span></li><li><span><b>Summarize.</b> Gemini in the cloud, or Llama 3 on your own machine through Ollama</span></li></ol>
+<p>Researchers can add notes, read summaries beside the original PDF, and export the full review table to CSV.</p>
+<p class="sm"><b>Built with</b> Next.js 15, React 19, Django REST Framework, PostgreSQL, Celery, Redis, Docker</p>
+<div class="row"><a class="btn" href="https://github.com/Rishabds7/ai-research-assistant">Code on GitHub</a></div></div></section>
+
+<section class="proj" style="background:#c9c0ec"><div class="pic" role="img" aria-label="Rows of lilac bells with one vermilion bell" style="background-image:url(when.jpg);background-position:52% 50%"></div><div class="txt">
+<h2>Wheniverse</h2><p class="lead">Tell it what you care about. An AI agent watches the live web and alerts you when something happens.</p>
+<div class="nums"><div><b>10+</b><span>user-defined topics tracked</span></div><div><b>20+</b><span>live web sources checked</span></div><div><b>24/7</b><span>monitoring</span></div></div>
+<ol class="flow"><li><span><b>Search.</b> The agent checks sources through the Tavily API</span></li><li><span><b>Filter.</b> An LLM drops the noise and adds context to each event</span></li><li><span><b>Alert.</b> You get a real-time alert and a personal feed</span></li></ol>
+<p>A team project that started at a hackathon. I am a core technical member.</p>
+<p class="sm"><b>Built with</b> Python, Django, MongoDB, Tavily API, LLMs</p></div></section>
+</div>
+
+<style>
+.about{background:#fff}.about .in{display:grid;gap:clamp(44px,6vw,76px)}.pub{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 64px;align-items:end}.pub p{font-size:18px}
+.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:6px 40px;padding-block:26px;border-top:2px solid var(--ink)}.job ul{padding-left:1.1em;margin-top:10px;display:grid;gap:6px;max-width:44em}.job li::marker{color:var(--red)}.jobs h2{margin-bottom:28px}
+.sk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 36px}.sk p{margin-top:8px}
+@media(max-width:860px){.pub,.job{grid-template-columns:minmax(0,1fr)}.sk{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:460px){.sk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="about band" id="about"><div class="in">
+<div class="pub"><h2>Self-Supervised MRI Representation Learning for Cross-Domain Brain Diseases Classification</h2><div><p>First author, IEEE CogMI 2025. The study compared SimCLR, MoCo v3 and BYOL on four brain MRI datasets. I presented it as one of 8 selected papers.</p><p style="margin-top:16px"><a class="btn" href="https://doi.org/10.1109/CogMI67134.2025.00024">Read the paper</a></p></div></div>
+<div class="jobs"><h2>Experience</h2>
+<div class="job"><p>Feb 2025 to present</p><div><h3>Research Assistant, University at Buffalo</h3><ul><li>Lead research on self-supervised learning for brain disease classification, advised by Dr. Alina Vereshchaka</li><li>Building a RAG system that retrieves similar MRI cases and drafts clinical report summaries</li></ul></div></div>
+<div class="job"><p>Dec 2021 to Jul 2024</p><div><h3>Software Engineer, Tata Consultancy Services</h3><ul><li>Built Android front ends and Spring Boot services for BSNL’s 5G project</li><li>Worked on an XGBoost recommendation engine for SonyLIV</li><li>Wrote Appium tests across devices, cutting bug resolution time by 40%</li><li>Mentored 8 engineers and won two internal awards</li></ul></div></div>
+<div class="job"><p>Jan 2026</p><div><h3>M.S. Computer Science and Engineering, University at Buffalo</h3><p>GPA 3.8 out of 4.0</p></div></div>
+<div class="job"><p>Aug 2021</p><div><h3>B.E. Computer Science and Engineering, Global Academy of Technology</h3><p>Bengaluru, India</p></div></div></div>
+<div class="sk"><div><h3>Machine learning</h3><p>PyTorch, Transformers, OpenCV, XGBoost, Pandas, NumPy</p></div><div><h3>LLM systems</h3><p>RAG, LangChain, LangGraph, pgvector, Gemini, Ollama</p></div><div><h3>Software</h3><p>Python, Java, Kotlin, TypeScript, Django, FastAPI, Spring Boot, Next.js</p></div><div><h3>Data and cloud</h3><p>PostgreSQL, MongoDB, Redis, Celery, Docker, AWS, Google Cloud</p></div></div>
+</div></section>
+</main>
+<style>footer{background:var(--red)}footer .in{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:30px 60px;align-items:center}footer h2{font-size:clamp(38px,5.6vw,52px)}footer .mail{font-size:clamp(20px,2.6vw,28px);font-weight:700;margin:20px 0;overflow-wrap:anywhere}footer svg{width:100%;max-width:380px;justify-self:end}footer .sm{margin-top:34px}@media(max-width:700px){footer .in{grid-template-columns:minmax(0,1fr)}footer svg{max-width:200px;justify-self:start;order:-1}}</style>
+<footer class="band" id="contact"><div class="in"><div><h2>I’m open to AI and software engineering roles</h2><p class="mail"><a href="mailto:rishabds99@gmail.com">rishabds99@gmail.com</a></p><div class="row"><button class="btn" id="copy" type="button">Copy email</button><a class="btn o" href="https://www.linkedin.com/in/rishab-darshan-s/">LinkedIn</a><a class="btn o" href="https://github.com/Rishabds7">GitHub</a></div><p class="sm">Rishab S, Buffalo, NY. Project images are AI-generated illustrations, made with Comfy. They are not real scans.</p></div>
+<svg viewBox="4 0 216 146" aria-hidden="true"><g fill="#ff9a80"><path d="M8 42l20-8v100l-20 8zM37 39l20-8v100l-20 8zM95 32l20-8v100l-20 8zM124 29l20-8v100l-20 8zM153 26l20-8v100l-20 8zM182 23l20-8v100l-20 8z"/></g><path fill="#1d1433" d="M66 12l20-8v100l-20 8z"/></svg></div></footer>
+<script>{const b=document.getElementById('copy');b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('rishabds99@gmail.com');b.textContent='Copied'}catch{b.textContent='Select the address above'}setTimeout(()=>b.textContent='Copy email',2000)})}</script>
+</body></html>
